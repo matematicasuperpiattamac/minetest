@@ -3,12 +3,12 @@ apply plugin: 'com.android.application'
 import org.gradle.internal.os.OperatingSystem
 
 android {
-	compileSdk 34
+	compileSdk 36
 	ndkVersion "$ndk_version"
 	defaultConfig {
 		applicationId 'it.matematicasuperpiatta.minetest'
 		minSdk 21
-		targetSdk 34
+		targetSdk 36
 		versionName "${versionMajor}.${versionMinor}.${versionPatch}"
 		versionCode project.versionCode
 	}

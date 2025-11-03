@@ -26,7 +26,7 @@ class Configuration:
         self.debug = 'false'
         self.monitor = 'false'
         self.slack = 'false'
-        self.android_code = '73'
+        self.android_code = '81'
         ##########################
     
     def update_all(self):

@@ -4,7 +4,7 @@ project.ext.set("versionMajor", 1)
 project.ext.set("versionMinor", 2)
 project.ext.set("versionPatch", 1)
 // ^ keep in sync with cmake
-project.ext.set("versionCode", 73)
+project.ext.set("versionCode", 81)
 // NOTE: +2 after each release!
 // +1 for ARM and +1 for ARM64 APK's, because
 // each APK must have a larger `versionCode` than the previous
